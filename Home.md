@@ -1,4 +1,3 @@
-Welcome to the MazamaPurpleAir wiki!
 
 ## External Links
 ### E-BAM Documentation
